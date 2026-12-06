@@ -1,0 +1,16 @@
+Product understanding-Shady Meadows B&B
+
+overview:
+ Shady meadows B&B is a hospitality booking web application consisting of a public-facing storefront for prospective guest and an authenticated administration portal(admin) for the property management or staff operations. The system shows guests to discover rooms, check real-time availability, reserve stays and send inquiries while giving the owner full control
+The important question to ask the owner of the product is why does the website doesn't contain any user login-page or registration page for the new & old users. usually all the websites now-a-days have the user information saved so it is easier to know who has booked the room. 
+
+Test environment:
+Application---------- Shady meadows B&B
+Operating System------ Windows
+Browser--------------- Google chrome
+Testing Approach------- Manual Testing
+API tool--------------- Postman
+Database verification-- SQL
+Defect Tracking-------- GitHub
+Documentation---------- Excel
+
