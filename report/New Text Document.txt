@@ -1,0 +1,86 @@
+QA Testing Assessment – Final Project Report
+
+Project Name: Automation Testing – QA Assessment
+Application Under Test: https://automationintesting.online/
+Testing Tools: Selenium WebDriver, Java, TestNG, Postman, GitHub
+Automation Framework: Page Object Model (POM)
+
+1. Project Objective
+
+The objective was to evaluate the application’s functionality through manual and automation testing, identify defects, validate application behavior, and document testing activities.
+
+2. Manual Testing
+
+Activities performed:
+
+* Studied the application and identified key functionalities.
+* Prepared a Test Plan.
+* Designed 35 manual test cases.
+* Covered positive and negative testing scenarios.
+* Assigned Severity and Priority to test cases.
+* Defined expected results and validation steps.
+
+3. Test Planning and Documentation
+
+Prepared testing documentation covering:
+
+* Test Plan
+* Test Scenarios
+* Test Cases
+* Severity and Priority
+* Expected Results
+* Actual Results
+* Defect documentation
+
+4. Automation Testing – Java Selenium
+
+Implemented automation using the Page Object Model (POM).
+
+Activities:
+
+* Created Java automation project structure.
+* Created Home page class to maintain homepage element locators.
+* Created separate test classes to validate homepage tabs.
+* Used Selenium WebDriver to interact with application elements.
+* Organized reusable locators and test methods.
+
+5. API Testing – Postman
+
+Created 15 API test requests using the Restful Booker API.
+
+Testing coverage:
+
+* GET, POST, PUT, PATCH and DELETE methods.
+* Booking creation and retrieval.
+* Booking updates and deletion.
+* Authentication testing.
+* Negative testing.
+* Response and status code validation.
+* Collection variables and automated ID/token storage.
+
+6. Tools and Technologies
+
+* Java
+* Selenium WebDriver
+* TestNG
+* Page Object Model
+* Postman
+* REST API
+* GitHub
+* GitHub Desktop
+
+7. Project Deliverables
+
+* Test Plan
+* 23 Manual Test Cases
+* Severity and Priority Classification
+* Java Selenium Automation Framework
+* POM Implementation
+* Postman API Collection (15 Requests)
+* Project Documentation
+* GitHub Repository
+
+8. Conclusion
+
+the shady meadows B&B is a hotel booking and management application there are some scope of improvement by adding a user registration page for first user and a login page for frequent user usually if sign in and signup will be there the application will be look more secured and also while booking the same room overlapping sometime the page doesnot load but sometimes it loads and shows booking conformation. 
+and i have completed automation because of which i was unable to complete sql and Api but due to time limitation i wasn't able to complete it but the above are my recordings from testing the hotel booking (shady meadows B&B)application.
